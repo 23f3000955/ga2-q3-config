@@ -1,0 +1,4 @@
+port: 8924
+debug: false
+log_level: debug
+api_key: key-5p45gqb7ik
